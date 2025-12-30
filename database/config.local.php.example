@@ -1,0 +1,21 @@
+<?php
+/**
+ * Local Development Configuration
+ * 
+ * Copy this file to config.local.php and update with your local database credentials
+ * This file is ignored by git and allows local development without affecting production
+ * 
+ * For production servers (like InfinityFree):
+ * - Set environment variables: DB_HOST, DB_NAME, DB_USER, DB_PASS
+ * - Or update the main config.php directly (not recommended for version control)
+ */
+
+// Local development database settings
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'internships');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+
+// Development environment flag
+define('ENVIRONMENT', 'development');
+

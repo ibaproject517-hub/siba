@@ -1,0 +1,72 @@
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-11-12 07:01:01
+To:  (Supervisor)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Corporate Internship Feedback Request - General Assessment
+Body:
+Dear Supervisor,
+
+We are highly thankful to you and your organization for providing hands-on learning opportunities to our student at your esteemed organization.
+
+You are kindly requested to provide feedback for the following student:
+
+STUDENT DETAILS:
+- Name: ZOYA
+- CMS ID: 023-32-0014
+- Department: Economics
+- Company: btec
+
+In order to know their performance during the internship, we require feedback from supervisors. This feedback will help us strengthen our internship program.
+
+Please submit your response using the link below ideally by the end of this week.
+
+Feedback Form Link: http://localhost/iba/feedback/form.php?token=51679ff4f7a16e695cb88cafdc821c07f5d599386356c27c39ec7f063945a214&type=corporate
+
+This general feedback form includes assessments for:
+- General workplace performance (attendance, punctuality, attitude)
+- Job-specific skills and communication abilities
+- Overall performance evaluation and recommendations
+
+Thank you for your time and cooperation.
+
+Best regards,
+Sukkur IBA University
+Career Development Center
+SMTP Config: smtp.gmail.com:587
+===============================
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-11-12 07:01:09
+To:  (Supervisor)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Corporate Internship Feedback Request - General Assessment
+Body:
+Dear Supervisor,
+
+We are highly thankful to you and your organization for providing hands-on learning opportunities to our student at your esteemed organization.
+
+You are kindly requested to provide feedback for the following student:
+
+STUDENT DETAILS:
+- Name: ZOYA
+- CMS ID: 023-32-0014
+- Department: Economics
+- Company: btec
+
+In order to know their performance during the internship, we require feedback from supervisors. This feedback will help us strengthen our internship program.
+
+Please submit your response using the link below ideally by the end of this week.
+
+Feedback Form Link: http://localhost/iba/feedback/form.php?token=7d390513dcefe70c7b20c6132a260a87148d9f7712d233b166316e7b0b37dc04&type=corporate
+
+This general feedback form includes assessments for:
+- General workplace performance (attendance, punctuality, attitude)
+- Job-specific skills and communication abilities
+- Overall performance evaluation and recommendations
+
+Thank you for your time and cooperation.
+
+Best regards,
+Sukkur IBA University
+Career Development Center
+SMTP Config: smtp.gmail.com:587
+===============================

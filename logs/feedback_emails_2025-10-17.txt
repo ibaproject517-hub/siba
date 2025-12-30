@@ -1,0 +1,109 @@
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-10-17 06:55:31
+To: mnaeem@iba-suk.edu.pk (Test Supervisor)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Test Email from Sukkur IBA University - 2025-10-17 06:55:29
+Body:
+Dear Supervisor,
+
+This is a test email to verify the email system is working correctly.
+
+Test Details:
+- Time: 2025-10-17 06:55:29
+- System: Internship Management System
+- Purpose: Supervisor feedback email testing
+
+Best regards,
+Sukkur IBA University - Internship Department
+SMTP Config: smtp.gmail.com:587
+===============================
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-10-17 06:56:14
+To: supervisor@example.com (Dr. John Smith)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Supervisor Feedback Request - Ahmed Ali - Tech Solutions Pvt Ltd
+Body:
+Dear Dr. John Smith,
+
+I hope this email finds you well. I am writing to request your feedback regarding the internship performance of our student, Ahmed Ali, who has been interning at Tech Solutions Pvt Ltd.
+
+Student Details:
+- Name: Ahmed Ali
+- Company: Tech Solutions Pvt Ltd
+- Program: Engineering Internship
+
+Please provide your feedback using the following link:
+http://your-domain.com/feedback/form.php?token=abc123
+
+Your feedback is crucial for evaluating the student's performance and ensuring the quality of our internship program.
+
+If you have any questions or need assistance, please don't hesitate to contact us.
+
+Thank you for your time and cooperation.
+
+Best regards,
+Sukkur IBA University - Internship Department
+Email: mnaeem@iba-suk.edu.pk
+Phone: +92-71-5644200
+SMTP Config: smtp.gmail.com:587
+===============================
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-10-17 06:56:16
+To: test@example.com (Test Supervisor)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Test Engineering Internship Feedback Request
+Body:
+This is a test email for Engineering Internship feedback form.
+
+Best regards,
+Sukkur IBA University
+SMTP Config: smtp.gmail.com:587
+===============================
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-10-17 06:56:19
+To: test@example.com (Test Supervisor)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Test Business Internship Feedback Request
+Body:
+This is a test email for Business Internship feedback form.
+
+Best regards,
+Sukkur IBA University
+SMTP Config: smtp.gmail.com:587
+===============================
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-10-17 06:56:21
+To: test@example.com (Test Supervisor)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Test Computer Science Internship Feedback Request
+Body:
+This is a test email for Computer Science Internship feedback form.
+
+Best regards,
+Sukkur IBA University
+SMTP Config: smtp.gmail.com:587
+===============================
+=== SUPERVISOR FEEDBACK EMAIL ===
+Date: 2025-10-17 07:05:02
+To: test@company.com (Supervisor)
+From: Sukkur IBA University - Internship Department <mnaeem@iba-suk.edu.pk>
+Subject: Internship Feedback Request - General Assessment
+Body:
+Dear Supervisor,
+
+We are highly thankful to you and your organization for providing hands-on learning opportunities to our graduate(s) at your esteemed organization. Sukkur IBA University is striving hard to impart quality education to the students of underprivileged areas of Pakistan.
+
+You are kindly requested to provide feedback for student Muhammad Naeem at Updated Test Company.
+
+In order to know their performance during the internship, we are collecting feedback from supervisors. This feedback would not only help us in knowing their performance and would also allow us to strengthen our internship program.
+
+We would be thankful to you for sparing a few minutes to fill out the following form. Please submit your response using the link below ideally by the end of this week.
+
+Feedback Form Link: http://localhost/iba/feedback/form.php?token=c13aaba18c5d246da16958a109635e1f53c6c9cb21f62d549e73a7b314b89f7b
+
+Thank you for your kind support and cooperation and we look forward to having a strong collaboration between the two organizations.
+
+Best regards,
+Sukkur IBA University Internship Department
+SMTP Config: smtp.gmail.com:587
+===============================
